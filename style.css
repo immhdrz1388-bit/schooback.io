@@ -1,0 +1,275 @@
+/* ---------------------- */
+/*     FONT: VAZIR CDN    */
+/* ---------------------- */
+
+@import url('https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font@v30.1.0/dist/font-face.css');
+
+body {
+  font-family: 'Vazir', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fb;
+  color: #222;
+  line-height: 1.7;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+.container {
+  width: 90%;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+/* ---------------------- */
+/*        HEADER          */
+/* ---------------------- */
+
+header {
+  background: #0f172a;
+  color: #fff;
+  padding: 15px 0;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo {
+  font-size: 1.4rem;
+  font-weight: bold;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.nav-links li a {
+  color: #e5e7eb;
+  font-size: 0.95rem;
+  padding-bottom: 3px;
+  border-bottom: 2px solid transparent;
+}
+
+.nav-links li a:hover {
+  border-color: #38bdf8;
+}
+
+/* ---------------------- */
+/*         HERO           */
+/* ---------------------- */
+
+.hero {
+  background: linear-gradient(135deg, #0f172a, #1d4ed8);
+  color: #fff;
+  padding: 70px 0;
+}
+
+.hero-content {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 40px;
+}
+
+.hero-text {
+  flex: 1 1 280px;
+}
+
+.hero-text h1 {
+  font-size: 2.2rem;
+  margin-bottom: 15px;
+}
+
+.hero-text p {
+  margin-bottom: 20px;
+  max-width: 500px;
+}
+
+.hero-buttons {
+  display: flex;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.btn {
+  display: inline-block;
+  padding: 10px 20px;
+  border-radius: 6px;
+  font-size: 0.95rem;
+  cursor: pointer;
+  border: none;
+}
+
+.btn-primary {
+  background: #38bdf8;
+  color: #0f172a;
+}
+
+.btn-outline {
+  background: transparent;
+  color: #e5e7eb;
+  border: 1px solid #e5e7eb;
+}
+
+.hero-image {
+  flex: 1 1 260px;
+  min-height: 200px;
+  border-radius: 12px;
+  background: radial-gradient(circle at top left, #38bdf8, #0f172a);
+}
+
+/* ---------------------- */
+/*        SECTIONS        */
+/* ---------------------- */
+
+.section {
+  padding: 50px 0;
+}
+
+.section-title {
+  font-size: 1.6rem;
+  margin-bottom: 25px;
+  position: relative;
+}
+
+.section-title::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: -8px;
+  width: 60px;
+  height: 3px;
+  background: #38bdf8;
+}
+
+/* ---------------------- */
+/*         CARDS          */
+/* ---------------------- */
+
+.cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 20px;
+}
+
+.card {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.08);
+}
+
+.card h3 {
+  margin-bottom: 10px;
+  font-size: 1.1rem;
+}
+
+/* ---------------------- */
+/*        GALLERY         */
+/* ---------------------- */
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 15px;
+}
+
+.gallery-item {
+  background: #e5e7eb;
+  border-radius: 10px;
+  height: 180px;
+  overflow: hidden;
+}
+
+/* ---------------------- */
+/*        ABOUT           */
+/* ---------------------- */
+
+.about-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1.2fr);
+  gap: 30px;
+}
+
+.about-box {
+  background: #fff;
+  border-radius: 10px;
+  padding: 20px;
+  box-shadow: 0 8px 20px rgba(15, 23, 42, 0.06);
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: 30px;
+}
+
+form label {
+  display: block;
+  margin-bottom: 5px;
+  font-size: 0.9rem;
+}
+
+form input,
+form textarea {
+  width: 100%;
+  padding: 9px 10px;
+  margin-bottom: 12px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 0.9rem;
+}
+
+form textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+/* ---------------------- */
+/*         FOOTER         */
+/* ---------------------- */
+
+footer {
+  background: #0f172a;
+  color: #9ca3af;
+  padding: 18px 0;
+  margin-top: 40px;
+  font-size: 0.85rem;
+  text-align: center;
+}
+
+/* ---------------------- */
+/*      RESPONSIVE        */
+/* ---------------------- */
+
+@media (max-width: 768px) {
+  .hero-content,
+  .about-grid,
+  .contact-grid {
+    grid-template-columns: 1fr;
+    display: grid;
+  }
+
+  .hero {
+    padding: 40px 0;
+  }
+
+  .hero-text h1 {
+    font-size: 1.8rem;
+  }
+}
